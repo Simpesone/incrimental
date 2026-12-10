@@ -1,0 +1,17 @@
+{
+  "name": "League-Incrimental",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "npx tsc",
+    "start": "node dist/main.js",
+    "watch": "tsc --watch",
+    "start-demo": "node dist/måndagskopia.js"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}

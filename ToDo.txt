@@ -1,0 +1,6 @@
+Skapa delay på respawn
+skapa overkill - carry dmg till nästa minion
+tag bort enter / tab element
+skapa flera minions cannon meelee
+backgrund och bilder för minions (bit)
+skapa en fin "shop"
